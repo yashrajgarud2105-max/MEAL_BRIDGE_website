@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEAL BRIDGE | Donate Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <img src="./meal-bridge-logo.png" alt="MEAL BRIDGE Logo">
+        </a>
+
+        <button class="menu-btn" type="button" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html" class="active">Donate Food</a></li>
+            <li><a href="request.html">Request Food</a></li>
+            <li class="dropdown">
+                <button type="button" class="drop-btn" aria-expanded="false">About &#9662;</button>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="mission.html">Mission</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <button type="button" class="drop-btn" aria-expanded="false">Impact &#9662;</button>
+                <ul class="dropdown-menu">
+                    <li><a href="statistics.html">Statistics</a></li>
+                    <li><a href="stories.html">Success Stories</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">Donation History</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <button type="button" class="drop-btn" aria-expanded="false">Resources &#9662;</button>
+                <ul class="dropdown-menu">
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="guidelines.html">Food Safety Guidelines</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <button type="button" class="drop-btn" aria-expanded="false">Get Involved &#9662;</button>
+                <ul class="dropdown-menu">
+                    <li><a href="register.html">Donor Registration</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="schedule.html">Pickup Schedule</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <div class="container">
+            <p class="tagline">SHARE A MEAL, SHARE A SMILE</p>
+            <h1>Donate Food</h1>
+            <p>Your extra food can make a difference in someone's life.</p>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="container">
+
+            <div class="form-intro">
+                <h2>Food Donation Form</h2>
+                <p>
+                    Please fill in the details below so that your
+                    food donation can be recorded.
+                </p>
+            </div>
+
+            <form class="form-card" id="donateForm">
+
+                <div class="form-group">
+                    <label for="donorName">Donor Name</label>
+                    <input type="text" id="donorName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorPhone">Contact Number</label>
+                    <input type="tel" id="donorPhone"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="foodType">Type of Food</label>
+                    <select id="foodType" required>
+                        <option value="">Select food type</option>
+                        <option value="Cooked Food">Cooked Food</option>
+                        <option value="Packed Food">Packed Food</option>
+                        <option value="Fruits">Fruits</option>
+                        <option value="Vegetables">Vegetables</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Food Quantity</label>
+                    <input type="text" id="quantity"
+                           placeholder="Example: 20 meal packets" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donationDate">Preferred Donation Date</label>
+                    <input type="date" id="donationDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donationTime">Preferred Pickup Time</label>
+                    <input type="time" id="donationTime" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="pickupAddress">Pickup Address</label>
+                    <textarea id="pickupAddress"
+                              placeholder="Enter the complete pickup address"
+                              rows="3" required></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="donationNotes">Additional Details</label>
+                    <textarea id="donationNotes"
+                              placeholder="Enter any additional information"
+                              rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-btn">
+                    Submit Donation
+                </button>
+
+                <p id="donateMessage" class="form-message"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-grid">
+        <div>
+            <h3>MEAL BRIDGE</h3>
+            <p>Connecting Food with Hope.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <a href="donate.html">Donate Food</a>
+            <a href="request.html">Request Food</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="schedule.html">Pickup Schedule</a>
+        </div>
+        <div>
+            <h4>Learn More</h4>
+            <a href="about.html">About Us</a>
+            <a href="guidelines.html">Food Safety Guidelines</a>
+            <a href="faq.html">FAQ</a>
+            <a href="blog.html">Blog</a>
+        </div>
+        <div>
+            <h4>Connect</h4>
+            <a href="contact.html">Contact Us</a>
+            <a href="privacy.html">Privacy &amp; Terms</a>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>&copy; 2026 MEAL BRIDGE. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
